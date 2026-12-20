@@ -15,7 +15,7 @@ approaches to study biological systems and inform therapeutic design.
 - **Translational control and sequence models:** studying how mRNA sequences
   affect protein production and using those insights to design therapeutics.
 
-Find out more about our [research themes](https://uosddnb.github.io/DDNB_website/research-themes/),
+Find out more on our [website](https://uosddnb.github.io/DDNB_website/)
 [team](https://uosddnb.github.io/DDNB_website/team/) and
 [publications](https://uosddnb.github.io/DDNB_website/publications/) on our
 [website](https://uosddnb.github.io/DDNB_website/).
