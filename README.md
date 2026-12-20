@@ -16,7 +16,6 @@ approaches to study biological systems and inform therapeutic design.
   affect protein production and using those insights to design therapeutics.
 
 Find out more on our [website](https://uosddnb.github.io/DDNB_website/)
-[publications](https://uosddnb.github.io/DDNB_website/publications/) on our
 [website](https://uosddnb.github.io/DDNB_website/).
 
 ## Contact
